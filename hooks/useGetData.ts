@@ -36,7 +36,7 @@ export function useProductCartData() {
         };
 
         fetchProducts();
-    }, []); // Пустой массив зависимостей = выполняется один раз при монтировании
+    }, []); 
 
     return { products, loading, error };
 }

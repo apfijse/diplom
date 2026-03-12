@@ -9,10 +9,9 @@ interface Request {
 }
 
 export function useGetProductPhotoes({ productId }: Request) {
-    // Теперь это объект, поэтому в компоненте будут подсказки через точку
     const [photos, setPhotos] = useState<product_photoes[]>([]);; 
     const [loading, setLoading] = useState(true);
-    const [error, setError] = useState<string | null>(null); // Добавляем состояние ошибки
+    const [error, setError] = useState<string | null>(null); 
 
     useEffect(() => {
         const fetchPhotos = async () => {
